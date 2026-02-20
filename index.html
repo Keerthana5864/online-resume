@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthana | Digital Resume</title>
+
+<style>
+
+/* ===== PROFESSIONAL COLOR SYSTEM ===== */
+:root{
+    --primary:#1e3a8a;
+    --accent:#3b82f6;
+    --bg:#eef2f7;
+    --card:#ffffff;
+    --text:#1f2933;
+    --muted:#6b7280;
+}
+
+/* ===== BODY ===== */
+body{
+    font-family:"Segoe UI", Arial, sans-serif;
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    max-width:900px;
+    margin:50px auto;
+    background:var(--card);
+    padding:40px;
+    border-radius:14px;
+    box-shadow:0 12px 35px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.container:hover{
+    transform:translateY(-4px);
+}
+
+/* ===== HEADER ===== */
+header{
+    text-align:center;
+    border-bottom:3px solid var(--primary);
+    padding-bottom:20px;
+    margin-bottom:25px;
+}
+
+header h1{
+    margin:0;
+    color:var(--primary);
+    font-size:34px;
+    letter-spacing:1px;
+}
+
+header p{
+    margin:6px 0;
+    color:var(--muted);
+    font-size:15px;
+}
+
+/* ===== SECTION TITLES ===== */
+h2{
+    color:var(--primary);
+    border-left:5px solid var(--accent);
+    padding-left:12px;
+    margin-top:30px;
+    font-size:22px;
+}
+
+/* ===== TEXT ===== */
+p{
+    line-height:1.6;
+}
+
+/* ===== LIST ===== */
+ul{
+    padding-left:22px;
+}
+
+li{
+    margin:8px 0;
+}
+
+/* ===== TWO COLUMN GRID ===== */
+.two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    margin-top:35px;
+    font-size:14px;
+    color:var(--muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:700px){
+    .container{
+        margin:20px;
+        padding:25px;
+    }
+
+    .two-col{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Keerthana</h1>
+    <p>Yallapura, Tumkur – 572103</p>
+    <p>📧 keerthanavenkataramu@gmail.com | 📞 7349092783</p>
+</header>
+
+<section>
+<h2>Career Objective</h2>
+<p>
+Motivated and detail-oriented BCA student seeking an entry-level opportunity in IT.
+Skilled in programming, database management, and problem solving with a strong
+interest in emerging technologies. Dedicated to contributing positively while
+enhancing technical skills.
+</p>
+</section>
+
+<section>
+<h2>Education</h2>
+<ul>
+<li>Pursuing BCA – Vidyavahini First Grade College, Tumkur</li>
+<li>2nd PU (2023) – Vidyavahini PU College – <b>97.33%</b></li>
+<li>10th (2021) – Kalidasa PU College – <b>85%</b></li>
+</ul>
+</section>
+
+<section class="two-col">
+
+<div>
+<h2>Certificates</h2>
+<ul>
+<li>Basics of Cyber Security</li>
+<li>Artificial Intelligence</li>
+<li>MongoDB Basics</li>
+<li>AWS Cloud Foundations</li>
+</ul>
+</div>
+
+<div>
+<h2>Technical Skills</h2>
+<ul>
+<li>Programming Fundamentals</li>
+<li>MS Word, Excel, PowerPoint</li>
+<li>Web Development Interest</li>
+<li>Front-End Technologies</li>
+</ul>
+</div>
+
+</section>
+
+<section>
+<h2>Awards & Achievements</h2>
+<ul>
+<li>Best Presentation & Best Student of the Year</li>
+<li>Participant – Tech Trickery Coding Event</li>
+</ul>
+</section>
+
+<section>
+<h2>Interpersonal Skills</h2>
+<ul>
+<li>Strong Problem-Solving Ability</li>
+<li>Logical & Analytical Thinking</li>
+</ul>
+</section>
+
+<section>
+<h2>Work Experience</h2>
+<p>Fresher</p>
+</section>
+
+<footer>
+Digital Resume | Designed with HTML & CSS
+</footer>
+
+</div>
+
+</body>
+</html>
